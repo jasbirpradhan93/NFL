@@ -159,7 +159,7 @@ jupyter notebook
 
 ## 👤 Author
 
-**Sachin**
+**Jasbir Pradhan**
 Aspiring Data Analyst / Machine Learning Enthusiast
 
 ---
